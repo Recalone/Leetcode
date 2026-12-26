@@ -2,7 +2,7 @@ import numpy as np
 print("sperate number by , ")
 a=input().split(',')
 a=list(map(int,a))
-first_index=a.index(max(a)) if a.count(max(a))>1 and a.index(max(a)) <(len(a)/2) else len(a)-a[::-1].index(max(a))-1
+first_index=a.index(max(a))
 
 row=max(a)
 col=len(a)
